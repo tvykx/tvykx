@@ -17,24 +17,21 @@
   <rect x="1" y="1" width="628" height="258" rx="16" fill="#F0F6FC" stroke="#C8DDF5" stroke-width="2" />
   
     <text x="32" y="38" font-size="14" font-weight="700" fill="#4A6282">STATS // LOG-SCALE TOWERS</text>
-    <g transform="translate(508, 20)">
-    <rect x="0" y="0" width="96" height="22" rx="6" fill="#E1ECF8" stroke="#C8DDF5" stroke-width="1" />
-    <text x="48" y="15" text-anchor="middle" font-size="10" fill="#4A6282">Sample data</text>
-  </g>
+    
     <rect class="blk" x="64" y="194" width="48" height="12" rx="3" fill="#B3D4FC" style="animation-delay:0.00s" /><rect class="blk" x="64" y="178" width="48" height="12" rx="3" fill="#B3D4FC" style="animation-delay:0.08s" /><rect class="blk" x="64" y="162" width="48" height="12" rx="3" fill="#6BA8FA" style="animation-delay:0.16s" /><rect class="blk" x="64" y="146" width="48" height="12" rx="3" fill="#6BA8FA" style="animation-delay:0.24s" /><rect class="blk" x="64" y="130" width="48" height="12" rx="3" fill="#2563EB" style="animation-delay:0.32s" /><rect class="blk" x="64" y="114" width="48" height="12" rx="3" fill="#2563EB" style="animation-delay:0.40s" /><rect class="blk" x="64" y="98" width="48" height="12" rx="3" fill="#1D4ED8" style="animation-delay:0.48s" /><rect class="blk" x="64" y="82" width="48" height="12" rx="3" fill="#1D4ED8" style="animation-delay:0.56s" />
-      <text x="88" y="72" text-anchor="middle" font-size="15" font-weight="700" fill="#0B192C">1,802</text>
+      <text x="88" y="72" text-anchor="middle" font-size="15" font-weight="700" fill="#0B192C">1,803</text>
       <text x="88" y="234" text-anchor="middle" font-size="12" fill="#4A6282">Commits</text>
-    <rect class="blk" x="178" y="194" width="48" height="12" rx="3" fill="#B3D4FC" style="animation-delay:0.15s" /><rect class="blk" x="178" y="178" width="48" height="12" rx="3" fill="#B3D4FC" style="animation-delay:0.23s" /><rect class="blk" x="178" y="162" width="48" height="12" rx="3" fill="#6BA8FA" style="animation-delay:0.31s" />
-      <text x="202" y="152" text-anchor="middle" font-size="15" font-weight="700" fill="#0B192C">24</text>
+    <rect class="blk" x="178" y="194" width="48" height="12" rx="3" fill="#B3D4FC" style="animation-delay:0.15s" />
+      <text x="202" y="184" text-anchor="middle" font-size="15" font-weight="700" fill="#0B192C">0</text>
       <text x="202" y="234" text-anchor="middle" font-size="12" fill="#4A6282">PRs</text>
-    <rect class="blk" x="292" y="194" width="48" height="12" rx="3" fill="#B3D4FC" style="animation-delay:0.30s" /><rect class="blk" x="292" y="178" width="48" height="12" rx="3" fill="#B3D4FC" style="animation-delay:0.38s" /><rect class="blk" x="292" y="162" width="48" height="12" rx="3" fill="#6BA8FA" style="animation-delay:0.46s" />
-      <text x="316" y="152" text-anchor="middle" font-size="15" font-weight="700" fill="#0B192C">18</text>
+    <rect class="blk" x="292" y="194" width="48" height="12" rx="3" fill="#B3D4FC" style="animation-delay:0.30s" />
+      <text x="316" y="184" text-anchor="middle" font-size="15" font-weight="700" fill="#0B192C">0</text>
       <text x="316" y="234" text-anchor="middle" font-size="12" fill="#4A6282">Issues</text>
-    <rect class="blk" x="406" y="194" width="48" height="12" rx="3" fill="#B3D4FC" style="animation-delay:0.45s" /><rect class="blk" x="406" y="178" width="48" height="12" rx="3" fill="#B3D4FC" style="animation-delay:0.53s" /><rect class="blk" x="406" y="162" width="48" height="12" rx="3" fill="#6BA8FA" style="animation-delay:0.61s" /><rect class="blk" x="406" y="146" width="48" height="12" rx="3" fill="#6BA8FA" style="animation-delay:0.69s" />
-      <text x="430" y="136" text-anchor="middle" font-size="15" font-weight="700" fill="#0B192C">42</text>
+    <rect class="blk" x="406" y="194" width="48" height="12" rx="3" fill="#B3D4FC" style="animation-delay:0.45s" />
+      <text x="430" y="184" text-anchor="middle" font-size="15" font-weight="700" fill="#0B192C">0</text>
       <text x="430" y="234" text-anchor="middle" font-size="12" fill="#4A6282">Stars</text>
-    <rect class="blk" x="520" y="194" width="48" height="12" rx="3" fill="#B3D4FC" style="animation-delay:0.60s" /><rect class="blk" x="520" y="178" width="48" height="12" rx="3" fill="#B3D4FC" style="animation-delay:0.68s" /><rect class="blk" x="520" y="162" width="48" height="12" rx="3" fill="#6BA8FA" style="animation-delay:0.76s" />
-      <text x="544" y="152" text-anchor="middle" font-size="15" font-weight="700" fill="#0B192C">12</text>
+    <rect class="blk" x="520" y="194" width="48" height="12" rx="3" fill="#B3D4FC" style="animation-delay:0.60s" />
+      <text x="544" y="184" text-anchor="middle" font-size="15" font-weight="700" fill="#0B192C">2</text>
       <text x="544" y="234" text-anchor="middle" font-size="12" fill="#4A6282">Repos</text>
     
   
