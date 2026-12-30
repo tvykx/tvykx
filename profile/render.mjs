@@ -629,11 +629,13 @@ function renderFooter(theme) {
   return wrapSvg(w, h, theme, styles, body);
 }
 
+const CACHE_VER = Date.now();
+
 function pictureTag(name, alt, width = "100%") {
   return `<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/${name}-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="profile/cards/${name}-light.svg" />
-    <img alt="${esc(alt)}" src="profile/cards/${name}-dark.svg" width="${width}" />
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/${name}-dark.svg?v=${CACHE_VER}" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/${name}-light.svg?v=${CACHE_VER}" />
+    <img alt="${esc(alt)}" src="profile/cards/${name}-dark.svg?v=${CACHE_VER}" width="${width}" />
   </picture>`;
 }
 
