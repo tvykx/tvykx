@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="290" viewBox="0 0 1280 290" role="img">
+  <style>
+    text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; opacity: 1 !important; transform: none !important; }
+    }
+    
+    .branch { stroke-dasharray: 144; stroke-dashoffset: 144; animation: drawLine 12s ease-out infinite; }
+    .row { opacity: 0; animation: fadeRow 12s ease-out infinite; }
+    @keyframes drawLine {
+      0%, 4% { stroke-dashoffset: 144; }
+      22%, 86% { stroke-dashoffset: 0; }
+      96%, 100% { stroke-dashoffset: 144; }
+    }
+    @keyframes fadeRow {
+      0%, 6% { opacity: 0; transform: translateY(6px); }
+      18%, 86% { opacity: 1; transform: translateY(0); }
+      96%, 100% { opacity: 0; transform: translateY(6px); }
+    }
+  
+  </style>
+  <rect x="1" y="1" width="1278" height="288" rx="16" fill="#0A101D" stroke="#1B2A44" stroke-width="2" />
+  
+    <text x="42" y="42" font-size="14" font-weight="700" fill="#7F99BA">$ git log --graph --oneline</text>
+    <line class="branch" x1="58" y1="82" x2="58" y2="226" stroke="#1B52A3" stroke-width="3" stroke-linecap="round" />
+    
+      <g class="row" style="animation-delay:0.30s">
+        <rect x="52" y="76" width="12" height="12" rx="3" fill="#6CB6FF" />
+        <text x="86" y="86" font-size="15" font-weight="700" fill="#2F81F7">47ef3e5</text>
+        <text x="168" y="86" font-size="15" fill="#E6F0FF">feat: building autonomous AI agent skills &amp; web security tools <tspan fill="#2F81F7" font-weight="700">(HEAD -&gt; main)</tspan></text>
+        <text x="1238" y="86" text-anchor="end" font-size="13" fill="#7F99BA">today</text>
+      </g>
+    
+      <g class="row" style="animation-delay:0.65s">
+        <rect x="52" y="124" width="12" height="12" rx="3" fill="#2F81F7" />
+        <text x="86" y="134" font-size="15" font-weight="700" fill="#2F81F7">f4122ac</text>
+        <text x="168" y="134" font-size="15" fill="#E6F0FF">learn: deep-diving into OWASP API Top 10 &amp; SVG animation pipelines</text>
+        <text x="1238" y="134" text-anchor="end" font-size="13" fill="#7F99BA">this week</text>
+      </g>
+    
+      <g class="row" style="animation-delay:1.00s">
+        <rect x="52" y="172" width="12" height="12" rx="3" fill="#2F81F7" />
+        <text x="86" y="182" font-size="15" font-weight="700" fill="#2F81F7">796ff1e</text>
+        <text x="168" y="182" font-size="15" fill="#E6F0FF">ship: automated GitHub profile engine with daily GraphQL sync</text>
+        <text x="1238" y="182" text-anchor="end" font-size="13" fill="#7F99BA">last month</text>
+      </g>
+    
+      <g class="row" style="animation-delay:1.35s">
+        <rect x="52" y="220" width="12" height="12" rx="3" fill="#2F81F7" />
+        <text x="86" y="230" font-size="15" font-weight="700" fill="#2F81F7">8949ce9</text>
+        <text x="168" y="230" font-size="15" fill="#E6F0FF">init: started coding &amp; shipping open-source projects</text>
+        <text x="1238" y="230" text-anchor="end" font-size="13" fill="#7F99BA">2024</text>
+      </g>
+    
+  
+</svg>

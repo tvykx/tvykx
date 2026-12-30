@@ -1,0 +1,95 @@
+{
+  "username": "NO001coder",
+  "shortName": "NO001",
+  "role": "Developer building AI tools, security workflows & modern web apps",
+  "location": "Vietnam",
+  "avatar": "profile/avatar.jpg",
+  "avatarCrop": {
+    "leftRatio": 0.14,
+    "topRatio": 0.08,
+    "widthRatio": 0.64,
+    "heightRatio": 0.50
+  },
+  "theme": {
+    "light": {
+      "card": "#F0F6FC",
+      "border": "#C8DDF5",
+      "text": "#0B192C",
+      "secondary": "#4A6282",
+      "squares": ["#E1ECF8", "#B3D4FC", "#6BA8FA", "#2563EB", "#1D4ED8"],
+      "avatarShades": ["#E8F1FA", "#C4DDFB", "#91C0FA", "#589CF7", "#2B74E8", "#1A4FB8", "#0F2F78"]
+    },
+    "dark": {
+      "card": "#0A101D",
+      "border": "#1B2A44",
+      "text": "#E6F0FF",
+      "secondary": "#7F99BA",
+      "squares": ["#111C30", "#133261", "#1B52A3", "#2F81F7", "#6CB6FF"],
+      "avatarShades": ["#0E1729", "#13294B", "#1A4278", "#2362B5", "#3585F2", "#6EB0FF", "#B8DAFF"]
+    }
+  },
+  "about": [
+    { "message": "feat: building autonomous AI agent skills & web security tools", "date": "today" },
+    { "message": "learn: deep-diving into OWASP API Top 10 & SVG animation pipelines", "date": "this week" },
+    { "message": "ship: automated GitHub profile engine with daily GraphQL sync", "date": "last month" },
+    { "message": "init: started coding & shipping open-source projects", "date": "2024" }
+  ],
+  "stack": [
+    { "name": "TypeScript", "icon": "siTypescript" },
+    { "name": "JavaScript", "icon": "siJavascript" },
+    { "name": "Python", "icon": "siPython" },
+    { "name": "Node.js", "icon": "siNodedotjs" },
+    { "name": "React", "icon": "siReact" },
+    { "name": "Next.js", "icon": "siNextdotjs" },
+    { "name": "Tailwind", "icon": "siTailwindcss" },
+    { "name": "Docker", "icon": "siDocker" },
+    { "name": "Linux", "icon": "siLinux" },
+    { "name": "Git", "icon": "siGit" },
+    { "name": "GitHub", "icon": "siGithub" },
+    { "name": "PostgreSQL", "icon": "siPostgresql" },
+    { "name": "Redis", "icon": "siRedis" },
+    { "name": "Burp Suite", "icon": "siBurpsuite" },
+    { "name": "Playwright", "icon": "siPlaywright" },
+    { "name": "Vite", "icon": "siVite" }
+  ],
+  "projects": [
+    {
+      "name": "NO001coder",
+      "url": "https://github.com/NO001coder/NO001coder",
+      "description": "Animated square-grid GitHub profile powered by Node.js, pure CSS SVG & GitHub Actions.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "tags": ["svg", "github-actions", "profile"]
+    },
+    {
+      "name": "web-app-pentest-skill",
+      "url": "https://github.com/noxlak/web-app-pentest-skill",
+      "description": "AI Agent security skill (v2.0) for end-to-end web & API penetration testing.",
+      "language": "Markdown",
+      "languageColor": "#083fa1",
+      "tags": ["ai-agents", "appsec", "owasp"]
+    },
+    {
+      "name": "api-audit-kit",
+      "url": "https://github.com/NO001coder?tab=repositories",
+      "description": "Lightweight scripts for auth, CORS, and multi-tenant access control verification.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["security", "api", "automation"]
+    },
+    {
+      "name": "ui-motion-lab",
+      "url": "https://github.com/NO001coder?tab=repositories",
+      "description": "Experiments with pixel grids, micro-interactions, and zero-JS SVG animations.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "tags": ["ui", "motion", "svg"]
+    }
+  ],
+  "links": [
+    { "label": "GitHub", "handle": "@NO001coder", "url": "https://github.com/NO001coder", "icon": "siGithub" },
+    { "label": "Projects", "handle": "Repositories", "url": "https://github.com/NO001coder?tab=repositories", "icon": "siGit" },
+    { "label": "Stars", "handle": "Bookmarks", "url": "https://github.com/NO001coder?tab=stars", "icon": "siGithubactions" },
+    { "label": "Security", "handle": "AppSec Lab", "url": "https://github.com/noxlak/web-app-pentest-skill", "icon": "siOwasp" }
+  ]
+}
