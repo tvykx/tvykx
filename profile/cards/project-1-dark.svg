@@ -18,7 +18,7 @@
   
     <g class="pcard" style="animation-delay:0.00s">
       <rect x="32" y="30" width="12" height="12" rx="3" fill="#2F81F7" />
-      <text x="54" y="42" font-size="18" font-weight="700" fill="#E6F0FF">NO001coder</text>
+      <text x="54" y="42" font-size="18" font-weight="700" fill="#E6F0FF">tvykx</text>
       <circle cx="512" cy="36" r="5" fill="#f1e05a" />
       <text x="524" y="41" font-size="13" fill="#7F99BA">JavaScript</text>
       <text x="32" y="84" font-size="14" fill="#7F99BA">Animated square-grid GitHub profile powered by Node.js, pure CSS ...</text>

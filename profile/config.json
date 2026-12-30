@@ -1,6 +1,6 @@
 {
-  "username": "NO001coder",
-  "shortName": "NO001",
+  "username": "tvykx",
+  "shortName": "TVYK",
   "role": "Developer building AI tools, security workflows & modern web apps",
   "location": "Vietnam",
   "avatar": "profile/avatar.jpg",
@@ -54,8 +54,8 @@
   ],
   "projects": [
     {
-      "name": "NO001coder",
-      "url": "https://github.com/NO001coder/NO001coder",
+      "name": "tvykx",
+      "url": "https://github.com/tvykx/tvykx",
       "description": "Animated square-grid GitHub profile powered by Node.js, pure CSS SVG & GitHub Actions.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
@@ -71,7 +71,7 @@
     },
     {
       "name": "api-audit-kit",
-      "url": "https://github.com/NO001coder?tab=repositories",
+      "url": "https://github.com/tvykx?tab=repositories",
       "description": "Lightweight scripts for auth, CORS, and multi-tenant access control verification.",
       "language": "Python",
       "languageColor": "#3572A5",
@@ -79,7 +79,7 @@
     },
     {
       "name": "ui-motion-lab",
-      "url": "https://github.com/NO001coder?tab=repositories",
+      "url": "https://github.com/tvykx?tab=repositories",
       "description": "Experiments with pixel grids, micro-interactions, and zero-JS SVG animations.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
@@ -87,9 +87,9 @@
     }
   ],
   "links": [
-    { "label": "GitHub", "handle": "@NO001coder", "url": "https://github.com/NO001coder", "icon": "siGithub" },
-    { "label": "Projects", "handle": "Repositories", "url": "https://github.com/NO001coder?tab=repositories", "icon": "siGit" },
-    { "label": "Stars", "handle": "Bookmarks", "url": "https://github.com/NO001coder?tab=stars", "icon": "siGithubactions" },
+    { "label": "GitHub", "handle": "@tvykx", "url": "https://github.com/tvykx", "icon": "siGithub" },
+    { "label": "Projects", "handle": "Repositories", "url": "https://github.com/tvykx?tab=repositories", "icon": "siGit" },
+    { "label": "Stars", "handle": "Bookmarks", "url": "https://github.com/tvykx?tab=stars", "icon": "siGithubactions" },
     { "label": "Security", "handle": "AppSec Lab", "url": "https://github.com/noxlak/web-app-pentest-skill", "icon": "siOwasp" }
   ]
 }
