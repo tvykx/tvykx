@@ -19,7 +19,7 @@
     <text x="32" y="38" font-size="14" font-weight="700" fill="#4A6282">STATS // LOG-SCALE TOWERS</text>
     
     <rect class="blk" x="64" y="194" width="48" height="12" rx="3" fill="#B3D4FC" style="animation-delay:0.00s" /><rect class="blk" x="64" y="178" width="48" height="12" rx="3" fill="#B3D4FC" style="animation-delay:0.08s" /><rect class="blk" x="64" y="162" width="48" height="12" rx="3" fill="#6BA8FA" style="animation-delay:0.16s" /><rect class="blk" x="64" y="146" width="48" height="12" rx="3" fill="#6BA8FA" style="animation-delay:0.24s" /><rect class="blk" x="64" y="130" width="48" height="12" rx="3" fill="#2563EB" style="animation-delay:0.32s" /><rect class="blk" x="64" y="114" width="48" height="12" rx="3" fill="#2563EB" style="animation-delay:0.40s" /><rect class="blk" x="64" y="98" width="48" height="12" rx="3" fill="#1D4ED8" style="animation-delay:0.48s" /><rect class="blk" x="64" y="82" width="48" height="12" rx="3" fill="#1D4ED8" style="animation-delay:0.56s" />
-      <text x="88" y="72" text-anchor="middle" font-size="15" font-weight="700" fill="#0B192C">1,803</text>
+      <text x="88" y="72" text-anchor="middle" font-size="15" font-weight="700" fill="#0B192C">2,188</text>
       <text x="88" y="234" text-anchor="middle" font-size="12" fill="#4A6282">Commits</text>
     <rect class="blk" x="178" y="194" width="48" height="12" rx="3" fill="#B3D4FC" style="animation-delay:0.15s" />
       <text x="202" y="184" text-anchor="middle" font-size="15" font-weight="700" fill="#0B192C">0</text>
@@ -31,7 +31,7 @@
       <text x="430" y="184" text-anchor="middle" font-size="15" font-weight="700" fill="#0B192C">0</text>
       <text x="430" y="234" text-anchor="middle" font-size="12" fill="#4A6282">Stars</text>
     <rect class="blk" x="520" y="194" width="48" height="12" rx="3" fill="#B3D4FC" style="animation-delay:0.60s" />
-      <text x="544" y="184" text-anchor="middle" font-size="15" font-weight="700" fill="#0B192C">2</text>
+      <text x="544" y="184" text-anchor="middle" font-size="15" font-weight="700" fill="#0B192C">1</text>
       <text x="544" y="234" text-anchor="middle" font-size="12" fill="#4A6282">Repos</text>
     
   
